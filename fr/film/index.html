@@ -102,6 +102,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 .watch .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:16px 0 0}
 .transcript{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
 .transcript li{display:grid;grid-template-columns:3.5em 1fr;gap:10px;max-width:none}
+details>summary{cursor:pointer}
+details>summary h2{display:inline;margin:0}
+details[open]>summary{margin-bottom:8px}
 .transcript time{color:var(--muted);font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
 </style>
 </head>
@@ -117,7 +120,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
         <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-en.vtt" srclang="en" label="English">
         <a href="../../assets/film/yonsi-3-3-film-fr.mp4">Voir le film (MP4, 19 Mo)</a>
       </video>
-      <figcaption id="film-legende">Une minute pour découvrir la version 3.3, avec sous-titres : votre menu de la semaine, du petit-déjeuner au dîner, où l’on verrouille et remplace un repas (générer et modifier vos semaines fait partie de Premium) ; les calories et les macros estimés d’une recette et son <span class="nb">Nutri-Score</span> ; les desserts d’Extra ; la liste de courses rangée par rayon (le placard : Premium) ; le scan d’un produit, avec la fiche réduite pour tous et le scan complet avec « À surveiller » et « Alternatives » (Premium) ; le journal du jour et le calculateur de calories, qui n’enregistre rien ; et la photo de l’assiette, qui donne une estimation des calories (Premium ; iPhone compatible, iOS 27 ou plus récent). Le film se termine sur « Abonnement requis pour certaines fonctions. Valeurs nutritionnelles estimées. »</figcaption>
+      <figcaption id="film-legende">Le film de Yonsi 3.3 en une minute, en français, avec sous-titres français et anglais.</figcaption>
     </figure>
     <div class="actions">
       <a class="store" href="https://apps.apple.com/fr/app/id6815226972">
@@ -130,7 +133,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
     </div>
 
     <section id="transcription" style="margin-top:28px">
-      <h2>Transcription du film</h2>
+      <details>
+      <summary><h2>Transcription du film</h2></summary>
+      <p>Une minute pour découvrir la version 3.3, avec sous-titres : votre menu de la semaine, du petit-déjeuner au dîner, où l’on verrouille et remplace un repas (générer et modifier vos semaines fait partie de Premium) ; les calories et les macros estimés d’une recette et son <span class="nb">Nutri-Score</span> ; les desserts d’Extra ; la liste de courses rangée par rayon (le placard : Premium) ; le scan d’un produit, avec la fiche réduite pour tous et le scan complet avec « À surveiller » et « Alternatives » (Premium) ; le journal du jour et le calculateur de calories, qui n’enregistre rien ; et la photo de l’assiette, qui donne une estimation des calories (Premium ; iPhone compatible, iOS 27 ou plus récent). Le film se termine sur « Abonnement requis pour certaines fonctions. Valeurs nutritionnelles estimées. »</p>
       <p class="date">Les légendes du film, dans l’ordre, avec leur minutage (60 secondes).</p>
       <ol class="transcript">
         <li><time datetime="PT0S">0:00</time><span>Qu’est-ce qu’on mange cette semaine ?</span></li>
@@ -150,10 +155,12 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
         <li><time datetime="PT47S">0:47</time><span>Le dîner est prêt.</span></li>
         <li><time datetime="PT54S">0:54</time><span>Yonsi: Menu de la semaine — Abonnement requis pour certaines fonctions. Valeurs nutritionnelles estimées.</span></li>
       </ol>
+      </details>
     </section>
 
     <section id="english" lang="en">
-      <h2>English transcript</h2>
+      <details>
+      <summary><h2>English transcript</h2></summary>
       <p class="date">The film is in French; here are its English subtitles. <a href="../../?lang=en" hreflang="en">Yonsi in English</a>.</p>
       <ol class="transcript">
         <li><time datetime="PT0S">0:00</time><span>What are we eating this week?</span></li>
@@ -173,6 +180,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
         <li><time datetime="PT47S">0:47</time><span>Dinner is ready.</span></li>
         <li><time datetime="PT54S">0:54</time><span>Yonsi: Meal Planner — Subscription required for some features. Nutrition values are estimates.</span></li>
       </ol>
+      </details>
     </section>
   </main>
 

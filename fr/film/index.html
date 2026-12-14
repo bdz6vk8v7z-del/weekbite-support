@@ -59,9 +59,6 @@ body{background:var(--ground);color:var(--ink);font:16px/1.6 system-ui,-apple-sy
 .eyebrow{font:700 13px/1.2 system-ui,-apple-system,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:18px 0 8px;color:var(--hero-eyebrow)}
 h1{font:800 clamp(32px,8vw,46px)/1.05 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,sans-serif;margin:0;text-wrap:balance}
 .lede{font-size:19px;line-height:1.45;margin:12px 0 20px;max-width:40ch}
-.store{display:inline-block;line-height:0;border-radius:10px}
-.store img{height:52px;width:auto}
-.store:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .hero .note{display:block;margin-top:14px;font-size:14px;color:var(--muted)}
 .features{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:16px}
 .features li{max-width:none}
@@ -76,7 +73,6 @@ h1{font:800 clamp(32px,8vw,46px)/1.05 ui-rounded,"SF Pro Rounded",system-ui,-app
 }
 .film{margin:26px 0 0}
 .film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#000}
-.film figcaption{color:var(--muted);font-size:14px;margin-top:8px}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
 nav a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:6px 16px;border-radius:999px;background:var(--accent-soft);color:var(--accent);text-decoration:none;font-weight:600;font-size:14px}
 nav a:focus-visible,a:focus-visible,button:focus-visible,.shots:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -93,13 +89,14 @@ button:active{opacity:.85}
 dl{margin:8px 0 0} dt{font-weight:600;margin-top:14px} dd{margin:2px 0 0;color:var(--ink)}
 a{color:var(--accent)}
 footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
-  .nb { white-space: nowrap; }
 /* Page de lecture du film : le film en tête, plus large que les autres pages, visible sans défiler. */
-.wrap.watch{max-width:960px;padding-block:20px 64px}
-.watch h1{font-size:clamp(24px,5vw,34px);margin:18px 0 0}
+.wrap.watch{max-width:none;padding-block:8px 48px}
+.watch main,.watch nav,.watch footer{width:min(100%,calc((100vh - 96px)*16/9));width:min(100%,calc((100svh - 96px)*16/9));margin-inline:auto}
 .watch .film{margin:0}
-.watch .film figcaption{font-size:15px}
-.watch .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:16px 0 28px}
+.watch .film video{aspect-ratio:16/9;width:100%;height:auto}
+.watch h1{font-size:clamp(16px,2vw,20px);font-weight:600;line-height:1.3;color:var(--muted);margin:10px 0 0}
+.watch nav{margin-block:28px 32px}
+@media (max-width:640px){.watch .film{margin-inline:-16px}.watch .film video{border-radius:0;border-inline:0}}
 </style>
 </head>
 <body>
@@ -107,25 +104,14 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 <div class="wrap watch">
   <main id="main">
     <figure class="film" id="film">
-      <video controls preload="metadata" playsinline width="1280" height="720" poster="../../assets/film/yonsi-3-3-affiche-fr.jpg" aria-describedby="film-legende">
+      <video controls preload="metadata" playsinline width="1280" height="720" poster="../../assets/film/yonsi-3-3-affiche-fr.jpg" aria-labelledby="film-titre">
         <source src="../../assets/film/yonsi-3-3-film-fr.mp4" type="video/mp4">
         <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-fr.vtt" srclang="fr" label="Français">
         <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-en.vtt" srclang="en" label="English">
         <a href="../../assets/film/yonsi-3-3-film-fr.mp4">Voir le film (MP4, 19 Mo)</a>
       </video>
-      <figcaption id="film-legende">Le film de Yonsi 3.3 en une minute, en français, avec sous-titres français et anglais.</figcaption>
     </figure>
-    <h1>Yonsi 3.3 en une minute : le menu de la semaine, du petit-déjeuner au dîner</h1>
-    <div class="actions">
-      <a class="store" href="https://apps.apple.com/fr/app/id6815226972">
-        <picture>
-          <source srcset="../../assets/badge-app-store-white-fr-fr.svg" media="(prefers-color-scheme: dark)">
-          <img src="../../assets/badge-app-store-black-fr-fr.svg" width="165" height="52" alt="Télécharger dans l’App Store">
-        </picture>
-      </a>
-      <a href="../">Découvrir l’app Yonsi : menu de la semaine, recettes et courses</a>
-    </div>
-    <p>Une minute pour découvrir la version 3.3, avec sous-titres : votre menu de la semaine, du petit-déjeuner au dîner, où l’on verrouille et remplace un repas (générer et modifier vos semaines fait partie de Premium) ; les calories et les macros estimés d’une recette et son <span class="nb">Nutri-Score</span> ; les desserts d’Extra ; la liste de courses rangée par rayon (le placard : Premium) ; le scan d’un produit, avec la fiche réduite pour tous et le scan complet avec « À surveiller » et « Alternatives » (Premium) ; le journal du jour et le calculateur de calories, qui n’enregistre rien ; et la photo de l’assiette, qui donne une estimation des calories (Premium ; iPhone compatible, iOS 27 ou plus récent). Le film se termine sur « Abonnement requis pour certaines fonctions. Valeurs nutritionnelles estimées. »</p>
+    <h1 id="film-titre">Yonsi 3.3 en une minute : le menu de la semaine, du petit-déjeuner au dîner</h1>
   </main>
 
   <nav aria-label="Rubriques">
@@ -133,6 +119,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
     <a href="../#assistance">Assistance</a>
     <a href="../#confidentialite">Politique de confidentialité</a>
     <a href="../../?lang=en" lang="en" hreflang="en">English</a>
+    <a href="https://apps.apple.com/fr/app/id6815226972">Yonsi dans l’App Store</a>
   </nav>
   <footer>© 2026 Yonni Balustre · Yonsi · <a href="../">Version française</a> · <a href="../../?lang=en" lang="en" hreflang="en">English version</a></footer>
 </div>

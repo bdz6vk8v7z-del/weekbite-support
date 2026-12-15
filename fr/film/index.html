@@ -16,10 +16,10 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta property="og:image:alt" content="Affiche du film Yonsi 3.3">
-<meta property="og:video" content="https://yonsi.octetdor.fr/assets/film/yonsi-3-3-film-fr.mp4">
+<meta property="og:video" content="https://yonsi.octetdor.fr/assets/film/yonsi-3-3-film-vertical-fr.mp4">
 <meta property="og:video:type" content="video/mp4">
-<meta property="og:video:width" content="1280">
-<meta property="og:video:height" content="720">
+<meta property="og:video:width" content="1080">
+<meta property="og:video:height" content="1920">
 <meta property="og:site_name" content="Yonsi">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://yonsi.octetdor.fr/fr/film/">
@@ -27,7 +27,7 @@
 <link rel="apple-touch-icon" href="../../assets/icon-v30-180.png">
 <title>Yonsi 3.3 en une minute : le film du menu de la semaine</title>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoObject","name":"Yonsi 3.3 en une minute","description":"Présentation en une minute de Yonsi 3.3 pour iPhone : le menu de la semaine, du petit-déjeuner au dîner, un repas verrouillé et un autre remplacé (générer et modifier ses semaines : Premium), les calories et les macros estimés d’une recette et son Nutri-Score, les desserts d’Extra, la liste de courses par rayon, le scan d’un produit (fiche réduite pour tous, scan complet Premium avec « À surveiller » et « Alternatives »), le journal du jour, le calculateur de calories et la photo de l’assiette (estimation des calories).","thumbnailUrl":"https://yonsi.octetdor.fr/assets/film/yonsi-3-3-affiche-fr.jpg","uploadDate":"2026-12-06T12:31:37+01:00","duration":"PT1M","contentUrl":"https://yonsi.octetdor.fr/assets/film/yonsi-3-3-film-fr.mp4","inLanguage":"fr","url":"https://yonsi.octetdor.fr/fr/film/"}
+{"@context":"https://schema.org","@type":"VideoObject","name":"Yonsi 3.3 en une minute","description":"Présentation en une minute de Yonsi 3.3 pour iPhone : le menu de la semaine, du petit-déjeuner au dîner, un repas verrouillé et un autre remplacé (générer et modifier ses semaines : Premium), les calories et les macros estimés d’une recette et son Nutri-Score, les desserts d’Extra, la liste de courses par rayon, le scan d’un produit (fiche réduite pour tous, scan complet Premium avec « À surveiller » et « Alternatives »), le journal du jour, le calculateur de calories et la photo de l’assiette (estimation des calories).","thumbnailUrl":"https://yonsi.octetdor.fr/assets/film/yonsi-3-3-affiche-vertical-fr.jpg","uploadDate":"2026-12-06T12:31:37+01:00","duration":"PT1M","contentUrl":"https://yonsi.octetdor.fr/assets/film/yonsi-3-3-film-vertical-fr.mp4","inLanguage":"fr","url":"https://yonsi.octetdor.fr/fr/film/"}
 </script>
 <style>
 /* Colours of the app's "Solaire" theme: corn cream, espresso ink, tomato accent. */
@@ -91,12 +91,12 @@ a{color:var(--accent)}
 footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 /* Page de lecture du film : le film en tête, plus large que les autres pages, visible sans défiler. */
 .wrap.watch{max-width:none;padding-block:8px 48px}
-.watch main,.watch nav,.watch footer{width:min(100%,calc((100vh - 130px)*16/9));width:min(100%,calc((100svh - 130px)*16/9));margin-inline:auto}
+.watch main,.watch nav,.watch footer{width:min(100%,960px);margin-inline:auto}
 .watch .film{margin:0}
-.watch .film video{aspect-ratio:16/9;width:100%;height:auto}
-.watch h1{font-size:clamp(16px,2vw,20px);font-weight:600;line-height:1.3;color:var(--muted);margin:10px 0 0}
+.watch .film video{aspect-ratio:9/16;height:auto;margin-inline:auto;width:min(100%,1080px,calc((100vh - 130px)*9/16));width:min(100%,1080px,calc((100svh - 130px)*9/16))}
+.watch h1{font-size:clamp(16px,2vw,20px);font-weight:600;line-height:1.3;color:var(--muted);margin:10px 0 0;text-align:center}
 .watch nav{margin-block:28px 32px}
-@media (max-width:640px){.watch .film{margin-inline:-16px}.watch .film video{border-radius:0;border-inline:0}}
+@media (max-width:640px){.watch .film{margin-inline:-16px}.watch .film video{border-radius:0;border-inline:0;width:min(100%,calc((100vh - 16px)*9/16));width:min(100%,calc((100svh - 16px)*9/16))}}
 </style>
 </head>
 <body>
@@ -104,11 +104,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
 <div class="wrap watch">
   <main id="main">
     <figure class="film" id="film">
-      <video controls preload="metadata" playsinline width="1280" height="720" poster="../../assets/film/yonsi-3-3-affiche-fr.jpg" aria-labelledby="film-titre">
-        <source src="../../assets/film/yonsi-3-3-film-fr.mp4" type="video/mp4">
-        <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-fr.vtt" srclang="fr" label="Français">
-        <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-en.vtt" srclang="en" label="English">
-        <a href="../../assets/film/yonsi-3-3-film-fr.mp4">Voir le film (MP4, 19 Mo)</a>
+      <video controls preload="metadata" playsinline width="1080" height="1920" poster="../../assets/film/yonsi-3-3-affiche-vertical-fr.jpg" aria-labelledby="film-titre">
+        <source src="../../assets/film/yonsi-3-3-film-vertical-fr.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-vertical-fr.vtt" srclang="fr" label="Français">
+        <track kind="subtitles" src="../../assets/film/yonsi-3-3-film-vertical-en.vtt" srclang="en" label="English">
+        <a href="../../assets/film/yonsi-3-3-film-vertical-fr.mp4">Voir le film (MP4, 16 Mo)</a>
       </video>
     </figure>
     <h1 id="film-titre">Yonsi 3.3 en une minute : le menu de la semaine, du petit-déjeuner au dîner</h1>
